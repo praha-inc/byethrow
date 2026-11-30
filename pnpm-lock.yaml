@@ -370,8 +370,8 @@ importers:
         specifier: 2.1.5
         version: 2.1.5(@rspress/core@2.1.5(@rspack/core@2.3.2(@swc/helpers@0.5.24))(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1))
       '@rspress/plugin-twoslash':
-        specifier: 2.1.4
-        version: 2.1.4(@rspress/core@2.1.5(@rspack/core@2.3.2(@swc/helpers@0.5.24))(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1)(typescript@6.0.3)
+        specifier: 2.1.5
+        version: 2.1.5(@rspress/core@2.1.5(@rspack/core@2.3.2(@swc/helpers@0.5.24))(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1)(typescript@6.0.3)
       '@rstest/core':
         specifier: 0.12.6
         version: 0.12.6
@@ -1980,8 +1980,8 @@ packages:
     peerDependencies:
       '@rspress/core': ^2.1.0-beta.2
 
-  '@rspress/plugin-twoslash@2.1.4':
-    resolution: {integrity: sha512-qv2caUHTXIbaMOrfHbI1xttIeWiI5DrleGsI3EWgmnfbhw8N8QeOnzaDVTHIDaVdXfnnImWmKFrqT5EYe9wdFw==}
+  '@rspress/plugin-twoslash@2.1.5':
+    resolution: {integrity: sha512-H+trZPoX2u+PRntpXX1hrSzMI03uFQFrBF79AJ0M92LauKGTwHqo5BL2lKISDvSTt9fRkzNcJLdc5om85QwjkQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       '@rspress/core': ^2.1.0-beta.2
@@ -5772,7 +5772,7 @@ snapshots:
     dependencies:
       '@rspress/core': 2.1.5(@rspack/core@2.3.2(@swc/helpers@0.5.24))(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1)
 
-  '@rspress/plugin-twoslash@2.1.4(@rspress/core@2.1.5(@rspack/core@2.3.2(@swc/helpers@0.5.24))(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1)(typescript@6.0.3)':
+  '@rspress/plugin-twoslash@2.1.5(@rspress/core@2.1.5(@rspack/core@2.3.2(@swc/helpers@0.5.24))(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1)(typescript@6.0.3)':
     dependencies:
       '@floating-ui/dom': 1.8.0
       '@rspress/core': 2.1.5(@rspack/core@2.3.2(@swc/helpers@0.5.24))(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1)
