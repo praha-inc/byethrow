@@ -62,7 +62,7 @@
   },
   "devDependencies": {
     "@praha/byethrow-website": "workspace:*",
-    "@rslib/core": "1.0.7",
+    "@rslib/core": "1.1.0",
     "@types/node": "24.19.4",
     "oxlint": "1.94.0",
     "tsx": "4.23.15",
