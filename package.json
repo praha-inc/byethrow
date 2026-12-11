@@ -13,7 +13,7 @@
     "version:prepublish": "pkg-pr-new publish --pnpm --compact './packages/*'"
   },
   "devDependencies": {
-    "@changesets/changelog-github": "1.0.1",
+    "@changesets/changelog-github": "2.0.1",
     "@changesets/cli": "3.1.0",
     "@praha/oxlint-config-standard": "1.0.3",
     "@tsconfig/strictest": "2.0.9",
