@@ -52,7 +52,7 @@
   "devDependencies": {
     "@praha/byethrow": "workspace:*",
     "@rslib/core": "1.1.1",
-    "oxlint": "1.94.0",
+    "oxlint": "1.97.0",
     "typescript": "6.0.3",
     "vitest": "5.1.2"
   },
