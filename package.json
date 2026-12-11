@@ -23,5 +23,5 @@
     "turbo": "2.11.14",
     "vitest": "5.1.2"
   },
-  "packageManager": "pnpm@12.27.0"
+  "packageManager": "pnpm@12.28.0"
 }
