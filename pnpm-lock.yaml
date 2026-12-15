@@ -367,8 +367,8 @@ importers:
         specifier: 1.4.1
         version: 1.4.1
       '@rspress/plugin-sitemap':
-        specifier: 2.1.6
-        version: 2.1.6(@rspress/core@2.2.0(@rspack/core@2.3.7(@swc/helpers@0.5.23))(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1))
+        specifier: 2.2.0
+        version: 2.2.0(@rspress/core@2.2.0(@rspack/core@2.3.7(@swc/helpers@0.5.23))(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1))
       '@rspress/plugin-twoslash':
         specifier: 2.1.6
         version: 2.1.6(@rspress/core@2.2.0(@rspack/core@2.3.7(@swc/helpers@0.5.23))(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1)(typescript@6.0.3)
@@ -1817,8 +1817,8 @@ packages:
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
 
-  '@rspress/plugin-sitemap@2.1.6':
-    resolution: {integrity: sha512-5xerx/0ISvhf6x04N8ZC8sRozyPG5WMkh42mArekl7oEHx8WPzu6zYLr084v+uYyGgMSErxG26PpNtuNzONzyA==}
+  '@rspress/plugin-sitemap@2.2.0':
+    resolution: {integrity: sha512-O3GfCIoE7RLkiAGegsJFGMZ1lt3tuoL6nAhscw+CjyMFiPf4nR3t15XePBrxjiZAtDhjE2XBnwsTmVkzr9mgyw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       '@rspress/core': ^2.1.0-beta.2
@@ -5599,7 +5599,7 @@ snapshots:
       - micromark-util-types
       - supports-color
 
-  '@rspress/plugin-sitemap@2.1.6(@rspress/core@2.2.0(@rspack/core@2.3.7(@swc/helpers@0.5.23))(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1))':
+  '@rspress/plugin-sitemap@2.2.0(@rspress/core@2.2.0(@rspack/core@2.3.7(@swc/helpers@0.5.23))(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1))':
     dependencies:
       '@rspress/core': 2.2.0(@rspack/core@2.3.7(@swc/helpers@0.5.23))(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1)
 
