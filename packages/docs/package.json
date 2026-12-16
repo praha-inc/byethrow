@@ -65,7 +65,7 @@
     "@rslib/core": "1.1.2",
     "@types/node": "24.19.5",
     "oxlint": "1.94.0",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "typescript": "6.0.3"
   },
   "peerDependencies": {
