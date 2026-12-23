@@ -202,7 +202,7 @@ importers:
         version: 3.2.0
       '@praha/oxlint-config-standard':
         specifier: 1.0.3
-        version: 1.0.3(@praha/byethrow@0.13.0(typescript@6.0.3))(eslint@10.14.0(supports-color@8.1.1))(oxlint-tsgolint@7.0.2006)(oxlint@1.94.0(oxlint-tsgolint@7.0.2006))(supports-color@8.1.1)
+        version: 1.0.3(@praha/byethrow@0.13.0(typescript@7.1.2))(eslint@10.14.0(supports-color@8.1.1))(oxlint-tsgolint@7.0.2006)(oxlint@1.94.0(oxlint-tsgolint@7.0.2006))(supports-color@8.1.1)
       '@tsconfig/strictest':
         specifier: 2.0.9
         version: 2.0.9
@@ -230,19 +230,19 @@ importers:
     devDependencies:
       '@rslib/core':
         specifier: 1.1.3
-        version: 1.1.3(typescript@6.0.3)
+        version: 1.1.3(typescript@7.1.2)
       oxlint:
         specifier: 1.94.0
         version: 1.94.0(oxlint-tsgolint@7.0.2006)
       typedoc:
         specifier: 0.28.20
-        version: 0.28.20(typescript@6.0.3)
+        version: 0.28.20(typescript@7.1.2)
       typedoc-plugin-markdown:
         specifier: 4.14.1
-        version: 4.14.1(typedoc@0.28.20(typescript@6.0.3))
+        version: 4.14.1(typedoc@0.28.20(typescript@7.1.2))
       typescript:
-        specifier: 6.0.3
-        version: 6.0.3
+        specifier: 7.1.2
+        version: 7.1.2
       vitest:
         specifier: 5.1.2
         version: 5.1.2(@types/node@24.19.5)(vite@8.3.5(@types/node@24.19.5)(esbuild@0.28.2)(tsx@4.23.16)(yaml@2.9.1))
@@ -276,7 +276,7 @@ importers:
         version: link:../../website
       '@rslib/core':
         specifier: 1.1.3
-        version: 1.1.3(typescript@6.0.3)
+        version: 1.1.3(typescript@7.1.2)
       '@types/node':
         specifier: 24.19.5
         version: 24.19.5
@@ -287,8 +287,8 @@ importers:
         specifier: 4.23.16
         version: 4.23.16
       typescript:
-        specifier: 6.0.3
-        version: 6.0.3
+        specifier: 7.1.2
+        version: 7.1.2
 
   packages/oxlint:
     dependencies:
@@ -301,7 +301,7 @@ importers:
     devDependencies:
       '@rslib/core':
         specifier: 1.1.3
-        version: 1.1.3(typescript@6.0.3)
+        version: 1.1.3(typescript@7.1.2)
       dedent:
         specifier: 1.7.2
         version: 1.7.2
@@ -309,8 +309,8 @@ importers:
         specifier: 1.94.0
         version: 1.94.0(oxlint-tsgolint@7.0.2006)
       typescript:
-        specifier: 6.0.3
-        version: 6.0.3
+        specifier: 7.1.2
+        version: 7.1.2
       vitest:
         specifier: 5.1.2
         version: 5.1.2(@types/node@24.19.5)(vite@8.3.5(@types/node@24.19.5)(esbuild@0.28.2)(tsx@4.23.16)(yaml@2.9.1))
@@ -322,13 +322,13 @@ importers:
         version: link:../byethrow
       '@rslib/core':
         specifier: 1.1.3
-        version: 1.1.3(typescript@6.0.3)
+        version: 1.1.3(typescript@7.1.2)
       oxlint:
         specifier: 1.94.0
         version: 1.94.0(oxlint-tsgolint@7.0.2006)
       typescript:
-        specifier: 6.0.3
-        version: 6.0.3
+        specifier: 7.1.2
+        version: 7.1.2
       vitest:
         specifier: 5.1.2
         version: 5.1.2(@types/node@24.19.5)(vite@8.3.5(@types/node@24.19.5)(esbuild@0.28.2)(tsx@4.23.16)(yaml@2.9.1))
@@ -371,7 +371,7 @@ importers:
         version: 2.2.0(@rspress/core@2.2.0(@rspack/core@2.3.7(@swc/helpers@0.5.23))(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1))
       '@rspress/plugin-twoslash':
         specifier: 2.2.0
-        version: 2.2.0(@rspress/core@2.2.0(@rspack/core@2.3.7(@swc/helpers@0.5.23))(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1)(typescript@6.0.3)
+        version: 2.2.0(@rspress/core@2.2.0(@rspack/core@2.3.7(@swc/helpers@0.5.23))(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1)(typescript@7.1.2)
       '@rstest/core':
         specifier: 0.12.6
         version: 0.12.6
@@ -404,16 +404,16 @@ importers:
         version: 5.9.2
       typedoc:
         specifier: 0.28.20
-        version: 0.28.20(typescript@6.0.3)
+        version: 0.28.20(typescript@7.1.2)
       typedoc-plugin-frontmatter:
         specifier: 1.3.3
-        version: 1.3.3(typedoc-plugin-markdown@4.14.1(typedoc@0.28.20(typescript@6.0.3)))(typedoc@0.28.20(typescript@6.0.3))
+        version: 1.3.3(typedoc-plugin-markdown@4.14.1(typedoc@0.28.20(typescript@7.1.2)))(typedoc@0.28.20(typescript@7.1.2))
       typedoc-plugin-markdown:
         specifier: 4.14.1
-        version: 4.14.1(typedoc@0.28.20(typescript@6.0.3))
+        version: 4.14.1(typedoc@0.28.20(typescript@7.1.2))
       typescript:
-        specifier: 6.0.3
-        version: 6.0.3
+        specifier: 7.1.2
+        version: 7.1.2
       zod:
         specifier: 4.6.7
         version: 4.6.7
@@ -2149,6 +2149,132 @@ packages:
   '@typescript-eslint/types@8.72.1':
     resolution: {integrity: sha512-LmE5IhQet1BWOWEXqBrVtBPsMAOQ6Nzk35d+WLh3mk4EUF33sqlfxjio1MdYeSvKSG5skactKKuixBIKXhL4Rw==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+
+  '@typescript/typescript-aix-ppc64@7.1.2':
+    resolution: {integrity: sha512-YsNgZa+GznqU44qLeZgixR7cwSCJO9WHuI0bf7CtPV8Z1knfzy5kIU/I+P5b4BLtNNLyz6OAbDHLzCFN+jJLpg==}
+    engines: {node: '>=16.20.0'}
+    cpu: [ppc64]
+    os: [aix]
+
+  '@typescript/typescript-android-arm64@7.1.2':
+    resolution: {integrity: sha512-n2PyVOnlJtU4vqVxi2U3DknIcKjuGwGgXBiOjo3UOmF2isK3a14iZGTeNBjUZSGcmaU2t8OBuEXOtq3oPv5Iqw==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm64]
+    os: [android]
+
+  '@typescript/typescript-darwin-arm64@7.1.2':
+    resolution: {integrity: sha512-ROVgh8dtipoZEPF/9iT0KXjmSYYqEvJkE0lZ04hCOXuJM7aaZk/cqorkjTTxTg5flNNmgTkinIMKLso7xsqQAA==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@typescript/typescript-darwin-x64@7.1.2':
+    resolution: {integrity: sha512-M6lYqP/RRk/R7qhC1/1w529Ta9j+xPmPC07VVqJffPRDcSeV6gapFu3z6kpjv8pt5D3ukjjonG7OZ+6laa4A9Q==}
+    engines: {node: '>=16.20.0'}
+    cpu: [x64]
+    os: [darwin]
+
+  '@typescript/typescript-freebsd-arm64@7.1.2':
+    resolution: {integrity: sha512-HwXqnoIqGZw5Tqkg6rErOfs2LSsvQDJ1+QwoPVVVlS5UI9mUIc0/h+yAO6guvSn4gg9RqfcvxP2kcIIV4CxGGw==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm64]
+    os: [freebsd]
+
+  '@typescript/typescript-freebsd-x64@7.1.2':
+    resolution: {integrity: sha512-rrb0b6dPAgqvLCu6/dz7+urwmnikpWlbo7f75GjZTL1yZzM0KTiDH3o+2uKorWW0U2+EoUHnzDxMKKWOFXB/0A==}
+    engines: {node: '>=16.20.0'}
+    cpu: [x64]
+    os: [freebsd]
+
+  '@typescript/typescript-linux-arm64@7.1.2':
+    resolution: {integrity: sha512-zq0kYEeJC23DfgGqh8muxOJEAhNxbWpsHpjz1iSex7sO7mX5tGZsLPmIGQO7IkJPQYNLxSQRX4FHpvH094uT1w==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm64]
+    os: [linux]
+
+  '@typescript/typescript-linux-arm@7.1.2':
+    resolution: {integrity: sha512-FyanH4+/SarhqHEKDgTEObfKxoIWAlyMCwU37gAoZY9S3Fz6IOttqXQzL4QWac2hGZglbLw8RWyNiDcU9gGO0Q==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm]
+    os: [linux]
+
+  '@typescript/typescript-linux-loong64@7.1.2':
+    resolution: {integrity: sha512-0KSGwfqibTsLMvWZ7Y7jqZNeGYLpi8ckcbW9Ucm9/nuyIrbo305TcQcpDw0Cr+Mq5+LNnCLyYBjAsqtOb9q13w==}
+    engines: {node: '>=16.20.0'}
+    cpu: [loong64]
+    os: [linux]
+
+  '@typescript/typescript-linux-mips64el@7.1.2':
+    resolution: {integrity: sha512-XOOBsphHfdsTli6N7YE7NjkEVimdEABnlM1uebgI7nkmPJfJNjWcx9+y90UnKL/vY6w84XriVtClZySTb4VUTQ==}
+    engines: {node: '>=16.20.0'}
+    cpu: [mips64el]
+    os: [linux]
+
+  '@typescript/typescript-linux-ppc64@7.1.2':
+    resolution: {integrity: sha512-39qp4v0NxL4XMmTpFks6IMSgsDmJnXKXCF7X/QQav3saRdETDIqd2CVN+z3zr/h9xywlwSt3/d+Wf7lmcn3Yow==}
+    engines: {node: '>=16.20.0'}
+    cpu: [ppc64]
+    os: [linux]
+
+  '@typescript/typescript-linux-riscv64@7.1.2':
+    resolution: {integrity: sha512-DLoZiLLG20x0PijSJ6dNzxrrzyTNRSzxg5tJQitP1kUp7noNuaZgVR2LGBnv0/wZQzvTNJZZ1JY5Accsu5GLXQ==}
+    engines: {node: '>=16.20.0'}
+    cpu: [riscv64]
+    os: [linux]
+
+  '@typescript/typescript-linux-s390x@7.1.2':
+    resolution: {integrity: sha512-QM2qw0r6ipAknjGP+MAudLz8A6AWOy+Omy0MI7sFGRfP4XqcHOStZLS4IQa24wyfB6IilEo0jBnEcBpmIcRwyQ==}
+    engines: {node: '>=16.20.0'}
+    cpu: [s390x]
+    os: [linux]
+
+  '@typescript/typescript-linux-x64@7.1.2':
+    resolution: {integrity: sha512-LSv/JtN5OWFCbptROBUlqgGaYF1f7oF8jDCvrZiGIUQJZZEfCWI6QPVzV3L/o8at0PavPSzrjVhfUPdpJvg0cg==}
+    engines: {node: '>=16.20.0'}
+    cpu: [x64]
+    os: [linux]
+
+  '@typescript/typescript-netbsd-arm64@7.1.2':
+    resolution: {integrity: sha512-SIdelBM3Ez7gnKRKX7E+G3amRZxOfFOXNBG1+ctQ2o1WwXu1xv9vFUJZMNtEphmAA+X/kn1qMICra3Ere6xnBw==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm64]
+    os: [netbsd]
+
+  '@typescript/typescript-netbsd-x64@7.1.2':
+    resolution: {integrity: sha512-2ARc0RcV2C4ZMk5IGY2F7CwxQG109haDqKhW/ipjcqwcpirBA6Hsco80Fd1BEmEsEZZxRCNRsOTYDmry4hmvjg==}
+    engines: {node: '>=16.20.0'}
+    cpu: [x64]
+    os: [netbsd]
+
+  '@typescript/typescript-openbsd-arm64@7.1.2':
+    resolution: {integrity: sha512-7jGJg4ONS55EDZ1XM9NjAh8KMzs12d8Z5D9fNmXZCENUV9w9DsbTi6+tuJkZz+duv/2qwG4DN/uAjl/Hjld/mw==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm64]
+    os: [openbsd]
+
+  '@typescript/typescript-openbsd-x64@7.1.2':
+    resolution: {integrity: sha512-9eVxgWWbFYKitj1QdWooGuGtkRi9/G0voRkavzDSofnCeKk66fGTRnpl77JoeQvrQURQu2NdbE6W+1giO6Mpnw==}
+    engines: {node: '>=16.20.0'}
+    cpu: [x64]
+    os: [openbsd]
+
+  '@typescript/typescript-sunos-x64@7.1.2':
+    resolution: {integrity: sha512-o38jupUDH8Q+JE1i8CKZU4Qo54LTmpwXec0zajQ9L/hxSR/C/9NRYWa1oTM5KOBIAiPKThx5zCWNs0UNEfIeLg==}
+    engines: {node: '>=16.20.0'}
+    cpu: [x64]
+    os: [sunos]
+
+  '@typescript/typescript-win32-arm64@7.1.2':
+    resolution: {integrity: sha512-rX04yghyJ/j+MHeTZ4tF+UEGxJd5ou3vN8/MhEP1HyiGwxDx+di6AWv7jfQppBW5L31d9eIraIgkI64SDwYiFA==}
+    engines: {node: '>=16.20.0'}
+    cpu: [arm64]
+    os: [win32]
+
+  '@typescript/typescript-win32-x64@7.1.2':
+    resolution: {integrity: sha512-SNVdGaIOq1Ju3DwgbFp6ZgO3mLjR2Glav8VZkTVcfl3yrVVnU5XXKHLHzSNuuQzh/eB72A/+ekqeJ3vr8ofvgQ==}
+    engines: {node: '>=16.20.0'}
+    cpu: [x64]
+    os: [win32]
 
   '@typescript/vfs@1.6.5':
     resolution: {integrity: sha512-gobLHQLmvQGJInFk31NvgMd1uYzRXsd8qgnOssyLD055R2QPnw1ubRbBQ4+T+5qC7IQVuYXdvNDE2G7tMDVHgw==}
@@ -4084,9 +4210,9 @@ packages:
     peerDependencies:
       typescript: 5.0.x || 5.1.x || 5.2.x || 5.3.x || 5.4.x || 5.5.x || 5.6.x || 5.7.x || 5.8.x || 5.9.x || 6.0.x
 
-  typescript@6.0.3:
-    resolution: {integrity: sha512-y2TvuxSZPDyQakkFRPZHKFm+KKVqIisdg9/CZwm9ftvKXLP8NRWj38/ODjNbr43SsoXqNuAisEf1GdCxqWcdBw==}
-    engines: {node: '>=14.17'}
+  typescript@7.1.2:
+    resolution: {integrity: sha512-cdQgy9zeZD9/O33DgeCRmRCC2Krndfwy28I/iE3smiIe94nXIxVHOHTWDa/uVFOXVjsUlc6IWAgtn7cGAVIEog==}
+    engines: {node: '>=16.20.0'}
     hasBin: true
 
   uc.micro@2.1.0:
@@ -5280,16 +5406,16 @@ snapshots:
 
   '@pnpm/deps.graph-sequencer@1100.0.1': {}
 
-  '@praha/byethrow-oxlint@0.13.0(@praha/byethrow@0.13.0(typescript@6.0.3))(oxlint@1.94.0(oxlint-tsgolint@7.0.2006))':
+  '@praha/byethrow-oxlint@0.13.0(@praha/byethrow@0.13.0(typescript@7.1.2))(oxlint@1.94.0(oxlint-tsgolint@7.0.2006))':
     dependencies:
       '@oxlint/plugins': 1.94.0
-      '@praha/byethrow': 0.13.0(typescript@6.0.3)
+      '@praha/byethrow': 0.13.0(typescript@7.1.2)
       oxlint: 1.94.0(oxlint-tsgolint@7.0.2006)
 
-  '@praha/byethrow@0.13.0(typescript@6.0.3)':
+  '@praha/byethrow@0.13.0(typescript@7.1.2)':
     dependencies:
       '@standard-schema/spec': 1.1.0
-      typescript: 6.0.3
+      typescript: 7.1.2
 
   '@praha/error-factory@1.4.1': {}
 
@@ -5298,9 +5424,9 @@ snapshots:
       oxlint: 1.94.0(oxlint-tsgolint@7.0.2006)
       oxlint-tsgolint: 7.0.2006
 
-  '@praha/oxlint-config-standard@1.0.3(@praha/byethrow@0.13.0(typescript@6.0.3))(eslint@10.14.0(supports-color@8.1.1))(oxlint-tsgolint@7.0.2006)(oxlint@1.94.0(oxlint-tsgolint@7.0.2006))(supports-color@8.1.1)':
+  '@praha/oxlint-config-standard@1.0.3(@praha/byethrow@0.13.0(typescript@7.1.2))(eslint@10.14.0(supports-color@8.1.1))(oxlint-tsgolint@7.0.2006)(oxlint@1.94.0(oxlint-tsgolint@7.0.2006))(supports-color@8.1.1)':
     dependencies:
-      '@praha/byethrow-oxlint': 0.13.0(@praha/byethrow@0.13.0(typescript@6.0.3))(oxlint@1.94.0(oxlint-tsgolint@7.0.2006))
+      '@praha/byethrow-oxlint': 0.13.0(@praha/byethrow@0.13.0(typescript@7.1.2))(oxlint@1.94.0(oxlint-tsgolint@7.0.2006))
       '@praha/oxlint-config-internal': 1.0.3(oxlint-tsgolint@7.0.2006)(oxlint@1.94.0(oxlint-tsgolint@7.0.2006))
       '@stylistic/eslint-plugin': 5.10.0(eslint@10.14.0(supports-color@8.1.1))
       eslint-plugin-import-x: 4.17.1(eslint@10.14.0(supports-color@8.1.1))(supports-color@8.1.1)
@@ -5385,12 +5511,12 @@ snapshots:
     transitivePeerDependencies:
       - '@rspack/core'
 
-  '@rslib/core@1.1.3(typescript@6.0.3)':
+  '@rslib/core@1.1.3(typescript@7.1.2)':
     dependencies:
       '@rsbuild/core': 2.3.10
-      rsbuild-plugin-dts: 1.1.3(@rsbuild/core@2.3.10)(typescript@6.0.3)
+      rsbuild-plugin-dts: 1.1.3(@rsbuild/core@2.3.10)(typescript@7.1.2)
     optionalDependencies:
-      typescript: 6.0.3
+      typescript: 7.1.2
     transitivePeerDependencies:
       - '@module-federation/runtime-tools'
       - '@swc-next/parser-wasm'
@@ -5603,18 +5729,18 @@ snapshots:
     dependencies:
       '@rspress/core': 2.2.0(@rspack/core@2.3.7(@swc/helpers@0.5.23))(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1)
 
-  '@rspress/plugin-twoslash@2.2.0(@rspress/core@2.2.0(@rspack/core@2.3.7(@swc/helpers@0.5.23))(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1)(typescript@6.0.3)':
+  '@rspress/plugin-twoslash@2.2.0(@rspress/core@2.2.0(@rspack/core@2.3.7(@swc/helpers@0.5.23))(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1)(typescript@7.1.2)':
     dependencies:
       '@floating-ui/dom': 1.8.0
       '@rspress/core': 2.2.0(@rspack/core@2.3.7(@swc/helpers@0.5.23))(micromark-util-types@2.0.3)(micromark@4.0.3(supports-color@8.1.1))(supports-color@8.1.1)
-      '@shikijs/twoslash': 4.5.0(supports-color@8.1.1)(typescript@6.0.3)
+      '@shikijs/twoslash': 4.5.0(supports-color@8.1.1)(typescript@7.1.2)
       mdast-util-from-markdown: 2.1.0(supports-color@8.1.1)
       mdast-util-gfm: 3.1.0(supports-color@8.1.1)
       mdast-util-to-hast: 13.2.2
       picocolors: 1.1.1
       react: 19.3.1
-      twoslash: 0.3.9(supports-color@8.1.1)(typescript@6.0.3)
-      typescript: 6.0.3
+      twoslash: 0.3.9(supports-color@8.1.1)(typescript@7.1.2)
+      typescript: 7.1.2
     transitivePeerDependencies:
       - supports-color
 
@@ -5715,12 +5841,12 @@ snapshots:
       '@shikijs/core': 4.6.0
       '@shikijs/types': 4.6.0
 
-  '@shikijs/twoslash@4.5.0(supports-color@8.1.1)(typescript@6.0.3)':
+  '@shikijs/twoslash@4.5.0(supports-color@8.1.1)(typescript@7.1.2)':
     dependencies:
       '@shikijs/core': 4.5.0
       '@shikijs/types': 4.5.0
-      twoslash: 0.3.9(supports-color@8.1.1)(typescript@6.0.3)
-      typescript: 6.0.3
+      twoslash: 0.3.9(supports-color@8.1.1)(typescript@7.1.2)
+      typescript: 7.1.2
     transitivePeerDependencies:
       - supports-color
 
@@ -5932,10 +6058,73 @@ snapshots:
 
   '@typescript-eslint/types@8.72.1': {}
 
-  '@typescript/vfs@1.6.5(supports-color@8.1.1)(typescript@6.0.3)':
+  '@typescript/typescript-aix-ppc64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-android-arm64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-darwin-arm64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-darwin-x64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-freebsd-arm64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-freebsd-x64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-linux-arm64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-linux-arm@7.1.2':
+    optional: true
+
+  '@typescript/typescript-linux-loong64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-linux-mips64el@7.1.2':
+    optional: true
+
+  '@typescript/typescript-linux-ppc64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-linux-riscv64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-linux-s390x@7.1.2':
+    optional: true
+
+  '@typescript/typescript-linux-x64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-netbsd-arm64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-netbsd-x64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-openbsd-arm64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-openbsd-x64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-sunos-x64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-win32-arm64@7.1.2':
+    optional: true
+
+  '@typescript/typescript-win32-x64@7.1.2':
+    optional: true
+
+  '@typescript/vfs@1.6.5(supports-color@8.1.1)(typescript@7.1.2)':
     dependencies:
       debug: 4.4.3(supports-color@8.1.1)
-      typescript: 6.0.3
+      typescript: 7.1.2
     transitivePeerDependencies:
       - supports-color
 
@@ -8018,13 +8207,13 @@ snapshots:
       '@rolldown/binding-win32-arm64-msvc': 1.2.16
       '@rolldown/binding-win32-x64-msvc': 1.2.16
 
-  rsbuild-plugin-dts@1.1.3(@rsbuild/core@2.3.10)(typescript@6.0.3):
+  rsbuild-plugin-dts@1.1.3(@rsbuild/core@2.3.10)(typescript@7.1.2):
     dependencies:
       '@rsbuild/core': 2.3.10
       '@swc-next/parser': 0.11.0
       '@swc-next/walker': 0.11.0
     optionalDependencies:
-      typescript: 6.0.3
+      typescript: 7.1.2
     transitivePeerDependencies:
       - '@swc-next/parser-wasm'
 
@@ -8273,11 +8462,11 @@ snapshots:
 
   twoslash-protocol@0.3.9: {}
 
-  twoslash@0.3.9(supports-color@8.1.1)(typescript@6.0.3):
+  twoslash@0.3.9(supports-color@8.1.1)(typescript@7.1.2):
     dependencies:
-      '@typescript/vfs': 1.6.5(supports-color@8.1.1)(typescript@6.0.3)
+      '@typescript/vfs': 1.6.5(supports-color@8.1.1)(typescript@7.1.2)
       twoslash-protocol: 0.3.9
-      typescript: 6.0.3
+      typescript: 7.1.2
     transitivePeerDependencies:
       - supports-color
 
@@ -8287,26 +8476,48 @@ snapshots:
 
   type-detect@4.0.8: {}
 
-  typedoc-plugin-frontmatter@1.3.3(typedoc-plugin-markdown@4.14.1(typedoc@0.28.20(typescript@6.0.3)))(typedoc@0.28.20(typescript@6.0.3)):
+  typedoc-plugin-frontmatter@1.3.3(typedoc-plugin-markdown@4.14.1(typedoc@0.28.20(typescript@7.1.2)))(typedoc@0.28.20(typescript@7.1.2)):
     dependencies:
-      typedoc: 0.28.20(typescript@6.0.3)
-      typedoc-plugin-markdown: 4.14.1(typedoc@0.28.20(typescript@6.0.3))
+      typedoc: 0.28.20(typescript@7.1.2)
+      typedoc-plugin-markdown: 4.14.1(typedoc@0.28.20(typescript@7.1.2))
       yaml: 2.9.1
 
-  typedoc-plugin-markdown@4.14.1(typedoc@0.28.20(typescript@6.0.3)):
+  typedoc-plugin-markdown@4.14.1(typedoc@0.28.20(typescript@7.1.2)):
     dependencies:
-      typedoc: 0.28.20(typescript@6.0.3)
+      typedoc: 0.28.20(typescript@7.1.2)
 
-  typedoc@0.28.20(typescript@6.0.3):
+  typedoc@0.28.20(typescript@7.1.2):
     dependencies:
       '@gerrit0/mini-shiki': 3.23.0
       lunr: 2.3.9
       markdown-it: 14.3.3
       minimatch: 10.2.6
-      typescript: 6.0.3
+      typescript: 7.1.2
       yaml: 2.9.1
 
-  typescript@6.0.3: {}
+  typescript@7.1.2:
+    optionalDependencies:
+      '@typescript/typescript-aix-ppc64': 7.1.2
+      '@typescript/typescript-android-arm64': 7.1.2
+      '@typescript/typescript-darwin-arm64': 7.1.2
+      '@typescript/typescript-darwin-x64': 7.1.2
+      '@typescript/typescript-freebsd-arm64': 7.1.2
+      '@typescript/typescript-freebsd-x64': 7.1.2
+      '@typescript/typescript-linux-arm': 7.1.2
+      '@typescript/typescript-linux-arm64': 7.1.2
+      '@typescript/typescript-linux-loong64': 7.1.2
+      '@typescript/typescript-linux-mips64el': 7.1.2
+      '@typescript/typescript-linux-ppc64': 7.1.2
+      '@typescript/typescript-linux-riscv64': 7.1.2
+      '@typescript/typescript-linux-s390x': 7.1.2
+      '@typescript/typescript-linux-x64': 7.1.2
+      '@typescript/typescript-netbsd-arm64': 7.1.2
+      '@typescript/typescript-netbsd-x64': 7.1.2
+      '@typescript/typescript-openbsd-arm64': 7.1.2
+      '@typescript/typescript-openbsd-x64': 7.1.2
+      '@typescript/typescript-sunos-x64': 7.1.2
+      '@typescript/typescript-win32-arm64': 7.1.2
+      '@typescript/typescript-win32-x64': 7.1.2
 
   uc.micro@2.1.0: {}
 
