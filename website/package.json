@@ -25,7 +25,7 @@
     "@praha/error-factory": "1.4.1",
     "@rspress/plugin-sitemap": "2.2.1",
     "@rspress/plugin-twoslash": "2.2.1",
-    "@rstest/core": "0.12.6",
+    "@rstest/core": "1.0.1",
     "@types/node": "24.19.5",
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
